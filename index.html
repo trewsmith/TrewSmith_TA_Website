@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jotaro Kujo — Marine Biologist · Stand User</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Noto+Sans+JP:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span>Jotaro Kujo</span>
+      </a>
+      <nav id="navLinks" class="nav-links" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#missions">Missions</a>
+        <a href="#stand">Stand</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="home" class="hero">
+      <div class="hero-sfx" aria-hidden="true">ドドドド</div>
+
+      <div class="hero-left reveal">
+        <p class="eyebrow">Stand User — Joestar Bloodline</p>
+        <h1>
+          <span class="name-jp">空条 承太郎</span>
+          <span class="name-en">Jotaro Kujo</span>
+        </h1>
+        <p class="hero-sub">Marine Biologist &middot; Tactical Consultant &middot; Holder of Star Platinum</p>
+        <p class="hero-desc">
+          Ph.D. Marine Biology. Veteran of the 1989 Egypt Campaign. Eliminated DIO.
+          Assisted investigation in Morioh, 1999. Currently consulting for the
+          Speedwagon Foundation on Stand-related threat assessment.
+        </p>
+        <div class="hero-actions">
+          <a href="#missions" class="btn btn-gold">Mission Log</a>
+          <a href="#stand" class="btn btn-ghost">Stand Profile</a>
+        </div>
+      </div>
+
+      <div class="hero-right reveal">
+        <div class="identity-panel">
+          <div class="panel-header">
+            <span class="panel-label">Operative File</span>
+            <span class="panel-id">SPW-1989-JK03</span>
+          </div>
+          <dl class="panel-data">
+            <div class="data-row">
+              <dt>Full Name</dt>
+              <dd>Jotaro Kujo (空条 承太郎)</dd>
+            </div>
+            <div class="data-row">
+              <dt>Nationality</dt>
+              <dd>Japanese-American</dd>
+            </div>
+            <div class="data-row">
+              <dt>Stand</dt>
+              <dd>Star Platinum <span class="tag tag-green">Active</span></dd>
+            </div>
+            <div class="data-row">
+              <dt>Stand Type</dt>
+              <dd>Close-Range Power</dd>
+            </div>
+            <div class="data-row">
+              <dt>Affiliation</dt>
+              <dd>Speedwagon Foundation</dd>
+            </div>
+            <div class="data-row">
+              <dt>Clearance</dt>
+              <dd>Level 5 — Unrestricted</dd>
+            </div>
+            <div class="data-row">
+              <dt>Base</dt>
+              <dd>Tokyo / Global Operations</dd>
+            </div>
+          </dl>
+          <div class="panel-footer">
+            <span class="status-dot"></span>
+            <span>Available for select engagements</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section id="about" class="about section-pad">
+      <div class="container">
+        <div class="section-label reveal">Profile</div>
+        <h2 class="section-title left reveal">About Jotaro</h2>
+
+        <div class="about-layout">
+          <div class="about-portrait reveal">
+            <div class="portrait-frame">
+              <img
+                src="assets/jotaro-portrait.webp"
+                alt="Jotaro Kujo in his signature black gakuran jacket and cap"
+                onerror="this.parentElement.classList.add('no-image')"
+              />
+              <div class="portrait-fallback" aria-hidden="true">JK</div>
+            </div>
+            <blockquote class="pull-quote">
+              <p>"Yare yare daze."</p>
+              <cite>Jotaro Kujo, on most occasions</cite>
+            </blockquote>
+          </div>
+
+          <div class="about-body reveal">
+            <p>
+              Jotaro Kujo is a Japanese marine biologist and Stand user operating out of Tokyo.
+              A descendant of Jonathan Joestar, he manifests the Stand <strong>Star Platinum</strong> —
+              a close-range entity of extreme physical strength and millimeter-level precision.
+              He is methodical, difficult to read, and has never failed a mission.
+            </p>
+            <p>
+              Following the 1989 Egypt Campaign, Kujo completed his Ph.D. and established
+              a marine research practice. He maintains an active advisory role with the
+              Speedwagon Foundation, providing tactical analysis on Stand-related incidents
+              across East Asia and the Americas. In 1999 he traveled to Morioh, Japan, to
+              investigate anomalous Stand activity, supporting Josuke Higashikata's team
+              in neutralizing Yoshikage Kira.
+            </p>
+
+            <ul class="fact-list">
+              <li>
+                <span class="fact-key">Degree</span>
+                <span class="fact-val">Ph.D. Marine Biology, University of Florida</span>
+              </li>
+              <li>
+                <span class="fact-key">Signature Ability</span>
+                <span class="fact-val">Star Platinum: The World — temporal arrest up to 5 seconds</span>
+              </li>
+              <li>
+                <span class="fact-key">Combat Record</span>
+                <span class="fact-val">0 mission failures. All primary targets neutralized.</span>
+              </li>
+              <li>
+                <span class="fact-key">Languages</span>
+                <span class="fact-val">Japanese, English</span>
+              </li>
+              <li>
+                <span class="fact-key">Field Specialty</span>
+                <span class="fact-val">Stand threat identification, tactical close-range elimination</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider" aria-hidden="true"></div>
+    
+    <section id="missions" class="missions section-pad">
+      <div class="container">
+        <div class="section-label reveal">Operations</div>
+        <h2 class="section-title left reveal">Mission Log</h2>
+
+        <div class="filter-bar reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="combat">Combat</button>
+          <button class="filter-btn" data-filter="investigation">Investigation</button>
+          <button class="filter-btn" data-filter="legacy">Legacy</button>
+        </div>
+
+        <ol class="mission-log" id="missionLog">
+
+          <li class="mission-entry reveal" data-category="combat">
+            <div class="entry-meta">
+              <span class="entry-num">01</span>
+              <span class="entry-year">1989</span>
+              <span class="tag tag-gold">Combat</span>
+            </div>
+            <div class="entry-content">
+              <h3>Stardust Crusaders — Egypt Campaign</h3>
+              <p>
+                Led a six-person cross-continental operation from Kujo residence, Japan, to
+                Cairo, Egypt. Mission objective: locate and neutralize the resurrected vampire
+                DIO before his Stand ability, The World, could be consolidated. Duration: 50 days.
+                Route: Japan → Hong Kong → India → UAE → Egypt.
+              </p>
+              <div class="entry-outcome">
+                <span class="outcome-label">Outcome</span>
+                DIO neutralized. All primary team members survived with injuries. Holly Kujo's
+                Stand condition reversed within 24 hours of mission completion.
+              </div>
+              <div class="entry-tags">
+                <span class="tag tag-green">Team Leadership</span>
+                <span class="tag tag-green">Long-Range Operation</span>
+                <span class="tag tag-green">High-Value Target</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="mission-entry reveal" data-category="combat">
+            <div class="entry-meta">
+              <span class="entry-num">02</span>
+              <span class="entry-year">1989</span>
+              <span class="tag tag-gold">Combat</span>
+            </div>
+            <div class="entry-content">
+              <h3>Final Confrontation — DIO, Cairo</h3>
+              <p>
+                Solo engagement with DIO following team incapacitation. DIO's Stand, The World,
+                could stop time for approximately 9 seconds at full power. Kujo's Star Platinum
+                developed a parallel time-stop ability during the fight, enabling counterattack
+                within a frozen moment. Decisive engagement lasted under three minutes.
+              </p>
+              <div class="entry-outcome">
+                <span class="outcome-label">Outcome</span>
+                DIO eliminated. Star Platinum: The World ability confirmed and catalogued.
+                Joestar bloodline threat resolved after approximately 100 years.
+              </div>
+              <div class="entry-tags">
+                <span class="tag tag-green">Solo Operation</span>
+                <span class="tag tag-green">Time-Stop Countermeasure</span>
+                <span class="tag tag-green">Decisive</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="mission-entry reveal" data-category="investigation">
+            <div class="entry-meta">
+              <span class="entry-num">03</span>
+              <span class="entry-year">1999</span>
+              <span class="tag tag-gold">Investigation</span>
+            </div>
+            <div class="entry-content">
+              <h3>Morioh Stand Investigation — Yoshikage Kira</h3>
+              <p>
+                Deployed to Morioh, S City, Miyagi Prefecture, following Speedwagon Foundation
+                intelligence on anomalous Stand activity. Objective: identify and eliminate an
+                unknown Stand user responsible for serial disappearances. Provided intelligence
+                coordination, field advisory, and direct combat support to Josuke Higashikata's
+                local team.
+              </p>
+              <div class="entry-outcome">
+                <span class="outcome-label">Outcome</span>
+                Yoshikage Kira (Stand: Killer Queen) identified and eliminated. Morioh threat
+                fully resolved. SPW Foundation case file closed.
+              </div>
+              <div class="entry-tags">
+                <span class="tag tag-green">Intel Coordination</span>
+                <span class="tag tag-green">Stand ID</span>
+                <span class="tag tag-green">Advisory Role</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="mission-entry reveal" data-category="legacy">
+            <div class="entry-meta">
+              <span class="entry-num">04</span>
+              <span class="entry-year">Ongoing</span>
+              <span class="tag tag-gold">Legacy</span>
+            </div>
+            <div class="entry-content">
+              <h3>SPW Foundation — Stand Threat Assessment</h3>
+              <p>
+                Ongoing advisory engagement with the Speedwagon Foundation's Stand Research
+                Division. Responsibilities include threat classification, field protocol design,
+                and direct intervention on escalated cases. Consults on Stand ability cataloguing
+                from the Part 3 and Part 4 archives. Engagements accepted selectively.
+              </p>
+              <div class="entry-outcome">
+                <span class="outcome-label">Outcome</span>
+                Active. 100% threat neutralization rate across all consulted engagements.
+              </div>
+              <div class="entry-tags">
+                <span class="tag tag-green">Protocol Design</span>
+                <span class="tag tag-green">Threat Assessment</span>
+                <span class="tag tag-green">Foundation Advisory</span>
+              </div>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <div class="gold-divider" aria-hidden="true"></div>
+    
+    <section id="stand" class="stand section-pad">
+      <div class="container">
+        <div class="section-label reveal">Ability Profile</div>
+        <h2 class="section-title left reveal">Star Platinum</h2>
+        <p class="stand-kanji reveal" aria-label="Star Platinum in Japanese">スタープラチナ</p>
+
+        <div class="stand-feature reveal">
+          <div class="stand-rank-block">
+            <div class="rank-label">STAND RANK</div>
+            <div class="rank-grade">S</div>
+            <div class="rank-type">Close-Range<br>Power Type</div>
+          </div>
+          <div class="stand-summary">
+            <p>
+              Star Platinum is a short-range Stand of extreme physical strength and
+              precision. Its reach extends approximately 2 meters from the user.
+              Within that range, it is capable of shattering diamond, catching a
+              bullet mid-flight, and performing microsurgery-level tasks simultaneously.
+              It does not speak. It does not negotiate.
+            </p>
+            <p>
+              Latent ability — <strong>Star Platinum: The World</strong> — enables
+              complete temporal arrest for up to five seconds. Developed during the
+              DIO confrontation, 1989. Mechanism appears identical to DIO's The World;
+              precise origin of this parallel development remains under SPW investigation.
+            </p>
+          </div>
+          <div class="stand-abilities">
+            <div class="ability-item">
+              <i class="fa-solid fa-fist-raised" aria-hidden="true"></i>
+              <div>
+                <strong>ORA Barrage</strong>
+                <span>Rapid-fire precision strikes exceeding the speed of sound</span>
+              </div>
+            </div>
+            <div class="ability-item">
+              <i class="fa-solid fa-crosshairs" aria-hidden="true"></i>
+              <div>
+                <strong>Microsurgical Precision</strong>
+                <span>Fine motor control at sub-millimeter accuracy</span>
+              </div>
+            </div>
+            <div class="ability-item">
+              <i class="fa-solid fa-clock" aria-hidden="true"></i>
+              <div>
+                <strong>The World</strong>
+                <span>Temporal arrest. Duration: up to 5 seconds.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stand-stats-grid reveal" id="statBars">
+          <div class="stat-block">
+            <div class="stat-header">
+              <span class="stat-name">Power</span>
+              <span class="stat-grade">A</span>
+            </div>
+            <div class="stat-track">
+              <div class="stat-fill" data-width="95"></div>
+            </div>
+            <p class="stat-note">Physical output exceeds any recorded Stand in SPW archives. DIO's The World is the only comparable measurement.</p>
+          </div>
+          <div class="stat-block">
+            <div class="stat-header">
+              <span class="stat-name">Speed</span>
+              <span class="stat-grade">A</span>
+            </div>
+            <div class="stat-track">
+              <div class="stat-fill" data-width="98"></div>
+            </div>
+            <p class="stat-note">Strike velocity confirmed above Mach 1. Individual punches are invisible to unassisted human observation.</p>
+          </div>
+          <div class="stat-block">
+            <div class="stat-header">
+              <span class="stat-name">Range</span>
+              <span class="stat-grade">C</span>
+            </div>
+            <div class="stat-track">
+              <div class="stat-fill" data-width="38"></div>
+            </div>
+            <p class="stat-note">Effective radius approximately 2m. Outside that limit, Star Platinum cannot manifest or act.</p>
+          </div>
+          <div class="stat-block">
+            <div class="stat-header">
+              <span class="stat-name">Precision</span>
+              <span class="stat-grade">A</span>
+            </div>
+            <div class="stat-track">
+              <div class="stat-fill" data-width="100"></div>
+            </div>
+            <p class="stat-note">Perfect rating. Demonstrated by catching bullets in flight and removing foreign bodies from human tissue without surgical equipment.</p>
+          </div>
+          <div class="stat-block">
+            <div class="stat-header">
+              <span class="stat-name">Durability</span>
+              <span class="stat-grade">A</span>
+            </div>
+            <div class="stat-track">
+              <div class="stat-fill" data-width="90"></div>
+            </div>
+            <p class="stat-note">Sustained damage from The World's barrages across multiple engagements. No permanent structural compromise recorded.</p>
+          </div>
+          <div class="stat-block">
+            <div class="stat-header">
+              <span class="stat-name">Potential</span>
+              <span class="stat-grade">A</span>
+            </div>
+            <div class="stat-track">
+              <div class="stat-fill" data-width="100"></div>
+            </div>
+            <p class="stat-note">Time-stop development mid-combat suggests continued latent capacity. Upper limit not yet established.</p>
+          </div>
+        </div>
+
+        <div class="stand-data-row reveal">
+          <div class="data-cell">
+            <span class="cell-label">Effective Range</span>
+            <span class="cell-value">~2 meters</span>
+          </div>
+          <div class="data-cell">
+            <span class="cell-label">Combat Style</span>
+            <span class="cell-value">Overwhelming force + surgical precision</span>
+          </div>
+          <div class="data-cell">
+            <span class="cell-label">Signature Move</span>
+            <span class="cell-value">ORA ORA ORA barrage</span>
+          </div>
+          <div class="data-cell">
+            <span class="cell-label">Special Ability</span>
+            <span class="cell-value">Star Platinum: The World</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    
+    
+    <section id="gallery" class="gallery section-pad">
+      <div class="container">
+        <div class="section-label reveal">Archive</div>
+        <h2 class="section-title left reveal">Field Record</h2>
+
+        <div class="gallery-grid reveal">
+          
+          <div class="gallery-card card-tall" style="--card-grad: linear-gradient(160deg, #1e1428 0%, #3a3642 100%)">
+            <div class="card-img-wrap">
+              <img src="assets/gallery-1.webp" alt="Egypt Campaign — the Stardust Crusaders crossing the Sahara, 1989" onerror="this.style.display='none'" />
+            </div>
+            <div class="card-caption">
+              <span class="caption-arc">Arc I · 1989</span>
+              <h4>Egypt Campaign</h4>
+              <p>50-day cross-continental operation. Six operatives. One objective.</p>
+            </div>
+          </div>
+
+          
+          <div class="gallery-card" style="--card-grad: linear-gradient(160deg, #2d0a08 0%, #3a3642 100%)">
+            <div class="card-img-wrap">
+              <img src="assets/gallery-2.jpg" alt="Final battle against DIO on the rooftops of Cairo" onerror="this.style.display='none'" />
+            </div>
+            <div class="card-caption">
+              <span class="caption-arc">Cairo · 1989</span>
+              <h4>Final Battle</h4>
+              <p>DIO neutralized. ~100 years of Joestar conflict concluded.</p>
+            </div>
+          </div>
+
+          
+          <div class="gallery-card" style="--card-grad: linear-gradient(160deg, #0a1f1a 0%, #3a3642 100%)">
+            <div class="card-img-wrap">
+              <img src="assets/gallery-3.webp" alt="Jotaro arriving in Morioh town for the investigation" onerror="this.style.display='none'" />
+            </div>
+            <div class="card-caption">
+              <span class="caption-arc">Morioh · 1999</span>
+              <h4>Morioh Arrival</h4>
+              <p>Arc IV deployment. Intel handoff to Josuke Higashikata.</p>
+            </div>
+          </div>
+
+          
+          <div class="gallery-card card-sm" style="--card-grad: linear-gradient(160deg, #1e1428 0%, #2d7a5c 100%)">
+            <div class="card-img-wrap">
+              <img src="assets/gallery-4.jpeg" alt="Star Platinum awakening during the Part 3 prison fight" onerror="this.style.display='none'" />
+            </div>
+            <div class="card-caption">
+              <span class="caption-arc">Origin</span>
+              <h4>Stand Awakening</h4>
+            </div>
+          </div>
+
+          
+          <div class="gallery-card card-sm" style="--card-grad: linear-gradient(160deg, #0a0a14 0%, #3a3642 100%)">
+            <div class="card-img-wrap">
+              <img src="assets/gallery-5.jpeg" alt="The World time stop activation — everything frozen" onerror="this.style.display='none'" />
+            </div>
+            <div class="card-caption">
+              <span class="caption-arc">The World</span>
+              <h4>Time Stop</h4>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider" aria-hidden="true"></div>
+
+    
+    
+    <section id="contact" class="contact section-pad">
+      <div class="container">
+        <div class="section-label reveal">Dispatch</div>
+        <h2 class="section-title left reveal">Make Contact</h2>
+
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <p>
+              Consultation requests, research collaborations, and Stand-related incident
+              reports are reviewed on a rolling basis. Responses within 1–5 business days.
+              Stand-related incidents are given operational priority.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <a href="mailto:jotaro@standmail.com">jotaro@standmail.com</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span>Tokyo, Japan / Global Operations</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                <span>Speedwagon Foundation, Field Division</span>
+              </li>
+            </ul>
+
+            <div class="contact-note">
+              <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+              <span>Engagements requiring Stand combat are accepted selectively. Provide full incident documentation.</span>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="Your full name" />
+              <span class="form-error" id="nameError" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="your@email.com" />
+              <span class="form-error" id="emailError" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Describe the situation. Be specific."></textarea>
+              <span class="form-error" id="messageError" role="alert"></span>
+            </div>
+            <button type="submit" class="btn btn-gold btn-submit">Send Dispatch</button>
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+              Dispatch received. Stand by.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-mark">JK</span>
+        
+      </div>
+      <p class="footer-copy">&copy; 2024 Jotaro Kujo. Speedwagon Foundation, Field Division.</p>
+      <div class="footer-links">
+        <a href="#home" class="back-top" aria-label="Back to top">
+          <i class="fa-solid fa-arrow-up"></i> Top
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
